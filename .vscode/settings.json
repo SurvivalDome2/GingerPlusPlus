@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "stdio.hpp": "cpp",
+        "logger.hpp": "cpp",
+        "windows.hpp": "cpp",
+        "window.hpp": "cpp",
+        "main.hpp": "cpp",
+        "vulkan_utils.hpp": "cpp",
+        "multi_thread.hpp": "cpp",
+        "window_procs.hpp": "cpp",
+        "system_error": "cpp",
+        "to_utils.hpp": "cpp",
+        "gr_utils.hpp": "cpp",
+        "vulkan.hpp": "cpp"
+    }
+}
